@@ -1,0 +1,34 @@
+{
+  "name": "bb-plugin-ollama-cloud-usage",
+  "version": "0.1.0",
+  "type": "module",
+  "keywords": ["bb-plugin", "ollama", "quota", "session"],
+  "engines": {
+    "bb": ">=0.47",
+    "bbPluginSdk": ">=0.6.79"
+  },
+  "bb": {
+    "name": "Ollama Cloud",
+    "description": "Shows the signed-in Ollama Cloud session and weekly quota in Provider usage.",
+    "branding": {
+      "icon": "./icons/ollama.svg",
+      "experimental_icons": { "ollama": "./icons/ollama.svg" }
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx"
+  },
+  "bbMarketplace": {
+    "category": "token-usage-and-limits"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.79",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^5.7.0"
+  }
+}
